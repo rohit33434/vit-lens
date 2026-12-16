@@ -1,6 +1,6 @@
 # ViT Lens
 
-Vision Transformer building blocks written for inspection: patchification, positional embeddings, self-attention, and attention-rollout maps.
+A compact, untrained Vision Transformer with patch embedding, positional embeddings, and a PyTorch transformer encoder.
 
 ## Quick start
 ```bash
@@ -9,8 +9,8 @@ uv run python -m vitlens.model
 ```
 
 ## Design
-Images become a token sequence of fixed-size patches. A class token pools global context; attention rollout projects its reasoning back onto the image grid.
+Images become a token sequence of fixed-size patches. A class token pools global context for the classifier.
 
 The implementation is intentionally concise and research-oriented, rather than a replacement for a trained foundation model.
 
-MIT License.
+Training, dataset evaluation, and attention visualization remain future work.

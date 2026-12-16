@@ -1,6 +1,11 @@
 [project]
-name="vit-lens"; version="0.1.0"; requires-python=">=3.10"
+name="vit-lens"
+version="0.1.0"
+requires-python=">=3.10"
 [project.optional-dependencies]
 train=["torch>=2.2", "torchvision>=0.17"]
 [tool.pytest.ini_options]
 pythonpath=["src"]
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
